@@ -1,0 +1,25 @@
+                              OLS Regression Results                             
+=================================================================================
+Dep. Variable:     impulsive_consumption   R-squared:                       0.603
+Model:                               OLS   Adj. R-squared:                  0.591
+Method:                    Least Squares   F-statistic:                     51.55
+Date:                   Thu, 24 Apr 2025   Prob (F-statistic):           2.65e-08
+Time:                           18:38:05   Log-Likelihood:                -19.208
+No. Observations:                     36   AIC:                             42.42
+Df Residuals:                         34   BIC:                             45.58
+Df Model:                              1                                         
+Covariance Type:               nonrobust                                         
+================================================================================
+                   coef    std err          t      P>|t|      [0.025      0.975]
+--------------------------------------------------------------------------------
+const            0.8922      0.316      2.825      0.008       0.250       1.534
+time_poverty     0.4625      0.064      7.180      0.000       0.332       0.593
+==============================================================================
+Omnibus:                        3.839   Durbin-Watson:                   1.858
+Prob(Omnibus):                  0.147   Jarque-Bera (JB):                3.563
+Skew:                           0.735   Prob(JB):                        0.168
+Kurtosis:                       2.535   Cond. No.                         22.7
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
